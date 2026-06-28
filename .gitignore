@@ -1,0 +1,4 @@
+lolpad
+*.o
+*.dSYM/
+.DS_Store
